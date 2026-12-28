@@ -46,7 +46,7 @@ jobs:
           cache: false
 
       - name: Install mise
-        uses: jdx/mise-action@d5574b52816a478f9d4e6529a3f6ff17a8a36785
+        uses: jdx/mise-action@c722c743dbd892aaee8cd40b27c07c71f159aa28
         with:
           github_token: ${{ steps.generate-token.outputs.token }}
           cache: false
